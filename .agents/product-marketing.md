@@ -1,11 +1,12 @@
 # Product Marketing Context
 
-**Document version:** v1
-**Last updated:** 2026-12-10
+**Document version:** v3
+**Last updated:** 2026-12-11
 
 > Scope note: the guest-house page **replaces the current site** as the homepage (decision 2026-12-10). The MCP-integrations messaging comes off. The company brand stays broader (web, apps, automation, software), so the name, logo and footer must not tie it to websites or hospitality.
 
 ## Product Overview
+**Name:** V&S Studios
 **One-liner:** Websites that help small South African guest houses take bookings directly, built and looked after by two local developers you can WhatsApp.
 **What it does:** We build a fast, mobile-first website for an owner-run guest house, B&B, lodge or self-catering place, with rooms, photos, rates and a WhatsApp or enquiry-form booking route. We set up their own domain and professional email, clean up their Google Business Profile so they show properly on Google Maps, and then look after the site every month for a small fee.
 **Product category:** Website design for guest houses / B&B websites (how owners search: "website for my guest house", "B&B website", "web designer Rustenburg").
@@ -68,7 +69,7 @@ Single buyer, so one main persona plus an influencer.
 - Free mock-up of *your* homepage before you pay.
 - You own your domain and content from day one, registered in your name.
 - Support on WhatsApp, from the two people who built it.
-- Local: based in [town/province], can visit.
+- Local: based in Pretoria and Johannesburg (Gauteng), about 1.5 hours from Rustenburg and closer to Hartbeespoort; can visit.
 **How we do it differently:** We do all the tech, from domain to Google listing, and keep looking after it monthly.
 **Why that's better:** The owner gets direct bookings and a professional presence without learning anything or chasing anyone.
 **Why customers choose us:** They saw their own place on the mock-up, they trust the founders as people, and they're not locked in.
@@ -112,7 +113,7 @@ Single buyer, so one main persona plus an influencer.
 | Warm | Talks like a person, uses "we" and "you" | Gushing, over-familiar | "Send us a WhatsApp and we'll sort it out." |
 | Confident | Says what we do plainly and stands behind it | Bragging, inventing results | "You own your domain. Full stop." |
 | Plain | Short sentences, everyday words | Dumbed down or slangy | "Guests can see your rooms, rates and where you are." |
-| Young and local | South African references, energetic | Trying too hard, heavy slang | "Based in [town], a short drive away." |
+| Young and local | South African references, energetic | Trying too hard, heavy slang | "Based in Pretoria, an hour from Hartbeespoort." |
 
 **Tone by context:**
 - Support: quick, friendly, practical.
@@ -152,4 +153,6 @@ Single buyer, so one main persona plus an influencer.
 | | | | | |
 
 ## Changelog
+- v3 (2026-12-11) — Button colour changed from burnt orange to cobalt blue (#2f5bd3); look carried over from the first site (serif headings, pen marks), without the hero wireframe sketch.
+- v2 (2026-12-11) — Business named V&S Studios (replaces the "Project X" placeholder). Visual identity: cream and black, with burnt orange reserved for primary buttons.
 - v1 (2026-12-10) — Initial context from the founders' launch brief and the existing repo; packages split by place size and job, guarantee, WhatsApp/form booking, and replacing the current homepage confirmed by the founders.

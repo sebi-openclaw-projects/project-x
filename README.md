@@ -1,6 +1,6 @@
-# Project X
+# V&S Studios
 
-Landing page for Project X, a South African studio that builds websites and MCP integrations for businesses. "Project X" is a placeholder name.
+Website for V&S Studios, a South African studio that builds websites, apps and automation for businesses, starting with websites for guest houses, B&Bs and lodges.
 
 Built with React, Vite, TypeScript and Tailwind CSS. Deployed on Vercel.
 
@@ -66,7 +66,7 @@ The form posts to `/api/quote`. The function checks the fields, drops spam caugh
 | `QUOTE_TO_EMAIL` | The address that receives quote requests |
 | `QUOTE_FROM_EMAIL` | The sender address |
 
-Until your domain is verified in Resend, keep `QUOTE_FROM_EMAIL` as `Project X <onboarding@resend.dev>`. That address can only deliver to the email on your Resend account. After you buy the domain, verify it in Resend and change the sender to an address on it, such as `quotes@yourdomain.co.za`.
+Until your domain is verified in Resend, keep `QUOTE_FROM_EMAIL` as `V&S Studios <onboarding@resend.dev>`. That address can only deliver to the email on your Resend account. After you buy the domain, verify it in Resend and change the sender to an address on it, such as `quotes@yourdomain.co.za`.
 
 ### Running the form locally
 
@@ -77,7 +77,7 @@ vercel dev
 
 ## Deploying
 
-1. In Vercel, import the GitHub repo. Vercel detects Vite and uses `npm run build` with `dist` as the output folder.
+1. In Vercel, import the GitHub repo. `vercel.json` tells Vercel what to do: it runs `npm run build:site`, which compiles the Tailwind CSS into `landing/index.html` and copies the landing page (`landing/`) into `dist/`, the folder that goes live. The functions in `api/` (including `/api/mockup`, the mock-up form) deploy alongside it. The old React site in `src/` is no longer deployed; `npm run build:react` still builds it if you need it.
 2. Add the environment variables listed above.
 3. Every push to `main` deploys to production. Other branches and pull requests get a preview URL.
 

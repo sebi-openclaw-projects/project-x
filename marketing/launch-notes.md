@@ -1,4 +1,34 @@
-# Launch notes: schema and pre-launch checklist
+# Launch notes: SEO, schema and pre-launch checklist
+
+## Brand
+
+**V&S Studios.** Cream (`#f8f2e7`) and black (`#151311`), with cobalt blue (`#2f5bd3`) kept for the important buttons (the mock-up buttons, the sticky mobile bar, the form button and the recommended package) and a few pen marks (a lighter `#7b9bf2` on the black bands). Cobalt was picked over orange, gold and teal because it's the opposite of warm cream, so it stands out most, and it still shows on the black bands. Keeping it rare is what makes those buttons stand out. Don't add it to headings or icons. The colours are set in `landing/tailwind.css`; run `npm run build:landing` after changing them.
+
+**Look:** carried over from the first site. Big Instrument Serif headings with Manrope for body text, black and cream bands, and hand-drawn pen marks (the underline in the hero, the circle around "15%", the arrow and note under How it works, the ticks, and the envelope sketch by the form). The wireframe sketch in the hero was removed on 2026-12-11. The fonts are in `landing/fonts/` (about 68 KB, SIL Open Font License), so deploy that folder with the page.
+
+## SEO
+
+**Already on the page**
+- Title and description aimed at local searches: "Guest House Websites in Rustenburg & Hartbeespoort | V&S Studios".
+- One H1 and a clear H2 per section; the towns and "guest house / B&B / lodge website" appear in visible text (problem section, FAQ, footer).
+- Canonical URL, `robots` meta, `lang="en-ZA"`.
+- Link previews (Open Graph and X cards) with `og-image.png`. This is what shows when someone shares the link on WhatsApp.
+- `apple-touch-icon.png`, `robots.txt` (blocks `/api/`) and `sitemap.xml`.
+- JSON-LD ProfessionalService (see below).
+- Speed: CSS inlined (about 32 KB), two preloaded fonts (about 68 KB in all, `font-display: swap` so text shows straight away), and no images in the hero. Speed on phones is a ranking factor too.
+
+**Before launch**
+- [ ] Replace `[yourdomain]` in `landing/index.html` (canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD), `robots.txt` and `sitemap.xml`. A wrong canonical can stop Google indexing the page, so don't launch with the placeholder.
+- [ ] Add the site to [Google Search Console](https://search.google.com/search-console), verify the domain, and submit `sitemap.xml`.
+- [ ] Set up the V&S Studios **Google Business Profile** as a service-area business (address hidden) covering Rustenburg, Mogwase and Hartbeespoort, with the website link. For "web designer Rustenburg" searches, this matters more than anything on the page.
+- [ ] Test the link preview by sending the live URL to yourself on WhatsApp.
+- [ ] Run [PageSpeed Insights](https://pagespeed.web.dev/) on the live URL (mobile).
+
+**After launch (the things that move rankings for a new site)**
+- Get listed where local businesses are listed: the Google Business Profile, Facebook page, LinkedIn company page, and SA business directories. Use the same name, number and town everywhere.
+- Each client site can carry a small "Website by V&S Studios" footer link, with the client's agreement.
+- Once there are clients, add a portfolio page and a short case study per client (real numbers only).
+
 
 ## Structured data (schema skill)
 
@@ -10,7 +40,7 @@
 **Left out on purpose:**
 - **FAQPage.** Google stopped showing FAQ rich results in May 2026. The FAQ on the page is still useful to readers and AI search, but adding FAQ markup won't get you anything in Google.
 - **Review / AggregateRating.** There are no reviews yet, and marking up reviews you don't have breaks Google's rules. Add them only once real clients leave reviews, and only for reviews shown on the page.
-- **Street address and geo coordinates.** If you work from home, don't publish your home address. Google accepts a LocalBusiness without a full street address, but it won't help much for Maps. **Your Google Business Profile matters far more than this markup for showing up on Maps.** Set one up for Project X itself as a "service-area business" with the address hidden, covering Rustenburg, Mogwase and Hartbeespoort.
+- **Street address and geo coordinates.** If you work from home, don't publish your home address. Google accepts a LocalBusiness without a full street address, but it won't help much for Maps. **Your Google Business Profile matters far more than this markup for showing up on Maps.** Set one up for V&S Studios itself as a "service-area business" with the address hidden, covering Rustenburg, Mogwase and Hartbeespoort.
 
 **Before launch:**
 - [ ] Replace `[yourdomain]`, phone, email, `[Town]`, `[Name 1]`, `[Name 2]`
@@ -34,7 +64,7 @@ The name, WhatsApp number, email, town, founders and mock-up turnaround are in t
 - [ ] **Photos of the two of you.** Casual, outdoors, in daylight, looking at the camera. One of each person, plus one together. Not stock-looking. Phone photos are fine. Resize to about 600 px wide and under 60 KB each.
 - [ ] **Your names, town and province** in the `SITE` settings block at the top of `landing/index.html`, and in the JSON-LD and privacy notice.
 - [ ] **WhatsApp Business number.** A dedicated number (a cheap prepaid SIM is fine) on the WhatsApp Business app, with a business profile: name, short description, hours, website link, and a greeting message ("Thanks for getting in touch! [Name 1] or [Name 2] will reply within one working day."). Put it in `SITE.whatsapp` in international format (`2782...`).
-- [ ] **Domain.** Register a .co.za for Project X (once the real name is decided). Point it at Vercel.
+- [ ] **Domain.** Register a .co.za for V&S Studios (once the real name is decided). Point it at Vercel.
 - [ ] **Business email** on that domain (for example hello@...). Verify the domain in Resend and set `QUOTE_FROM_EMAIL`.
 - [ ] **Form set-up.** `RESEND_API_KEY`, `QUOTE_TO_EMAIL` and `QUOTE_FROM_EMAIL` in Vercel. Send a test mock-up request from your phone on mobile data, and check it arrives.
 - [ ] **Privacy notice.** Fill in the placeholders in `landing/privacy.html`. Name the Information Officer, and register them with the Information Regulator.

@@ -47,7 +47,7 @@ That last point shapes everything. Visitors arrive cold, on a small screen, alre
 
 | # | Change | Why |
 |---|---|---|
-| 9 | **Founder trust strip in the hero:** two face photos + "[Name 1] and [Name 2], two developers from [town]. You'll talk to us directly." | Trust is the main objection, and there's no social proof yet. Faces above the fold are the strongest honest signal we have. |
+| 9 | **Founder trust strip in the hero:** two face photos + "Junior Velapi and Tlotlo Sebeela, two developers from Pretoria and Johannesburg. You'll talk to us directly." | Trust is the main objection, and there's no social proof yet. Faces above the fold are the strongest honest signal we have. |
 | 10 | **Moved "Why us" (founders) before pricing.** New order: hero, problem, what you get, how it works, founders, pricing, guarantee, FAQ, final CTA. | People who don't trust the seller judge the price as risk. Meeting the founders first makes R5,500 read as an investment with people they know. |
 | 11 | **"What's in your mock-up" line next to the form:** "Your name, your photos and your rooms on a real homepage design, sent to your WhatsApp as a picture." | Makes the free offer concrete. A vague "free consultation" converts worse than a specific thing. |
 | 12 | **Speed budget:** Tailwind compiled and inlined (27 KB of CSS, no CDN script that builds styles in the browser), no web fonts, no images in the hero apart from an HTML/CSS phone mock-up, founders' photos lazy-loaded and kept under 60 KB each. | Visitors are on mobile data. |

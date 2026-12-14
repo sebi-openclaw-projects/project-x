@@ -1,7 +1,7 @@
 # Landing page copy: guest houses
 
 Status: final copy. The psychology and CRO changes in [reviews.md](reviews.md) are applied below.
-Business name appears as **Project X** everywhere. In the HTML it's set once in a config block.
+Business name appears as **V&S Studios** everywhere. In the HTML it's set once in a config block.
 
 Things in `[square brackets]` are placeholders to fill before launch. `[NEED: ...]` marks proof we don't have yet.
 
@@ -31,7 +31,7 @@ Things in `[square brackets]` are placeholders to fill before launch. `[NEED: ..
 **WhatsApp button:** Chat to us on WhatsApp (opens WhatsApp with: "Hi, I'd like a free homepage mock-up for my place.")
 **Under the buttons:** Free, with no obligation. We reply on WhatsApp within one working day.
 
-**Founder strip:** [photo] [photo] [Name 1] and [Name 2], two developers from [town]. You'll talk to us directly.
+**Founder strip:** [photo] [photo] Junior Velapi and Tlotlo Sebeela, two developers from Pretoria and Johannesburg. You'll talk to us directly.
 
 **Wireframe:** Single column on mobile. Eyebrow, H1, subhead, then the two buttons stacked full width (mock-up button solid, WhatsApp button outlined in WhatsApp green). Trust line under them. Founder strip (two small round photos and one line) under the trust line. Below that on mobile, beside the text on desktop: a phone frame drawn in HTML/CSS showing a sample guest-house homepage, labelled "Example". Header: logo on the left, a small "Free mock-up" button on the right, no menu. Sticky bottom bar on mobile after scrolling past the hero: "Get free mock-up" and a WhatsApp icon.
 
@@ -104,15 +104,15 @@ Feature blocks (eyebrow = feature, heading = benefit):
 
 ## 5. Why us
 
-**H2:** Hi, we're [Name 1] and [Name 2]
+**H2:** Hi, we're Junior Velapi and Tlotlo Sebeela
 
-**Body:** We're two developers from [town], [province]. We started Project X to build websites, apps and software for South African businesses, and we're starting with guest houses because that's where we saw the clearest need. When we looked at places around us, most were hard to find online.
+**Body:** We're two developers from Pretoria and Johannesburg, Gauteng. We started V&S Studios to build websites, apps and software for South African businesses, and we're starting with guest houses because that's where we saw the clearest need. When we looked at places around us, most were hard to find online.
 
 If you've been let down by a "web guy" who disappeared, we understand. So we work differently. You talk to the two of us directly on WhatsApp. We're close enough to come and see your place. And everything we build for you is in your name.
 
 We're new, so we don't have a wall of reviews yet. That's why you see your homepage before you pay anything.
 
-**Small line:** Project X is 100% Black-owned, with Level 1 B-BBEE status as an exempt micro enterprise.
+**Small line:** V&S Studios is 100% Black-owned, with Level 1 B-BBEE status as an exempt micro enterprise.
 
 **Placeholder block (hidden until we have it):** Our work. [Client site 1], [Client site 2]. "[Testimonial]" — [Owner, Place, Town].
 [NEED: first client sites and testimonials. Until then, show demo sites, clearly labelled as demos.]
@@ -174,7 +174,7 @@ The monthly plan is month to month. Cancel with 30 days' notice and we hand ever
 - Your domain is registered in your name from day one.
 - Leave the monthly plan any time with 30 days' notice and we hand over your domain, content and logins.
 
-**Wireframe:** Bordered card with a simple shield/handshake icon, four ticked lines. Signed "[Name 1] and [Name 2]" in a handwriting-style line.
+**Wireframe:** Bordered card with a simple shield/handshake icon, four ticked lines. Signed "Junior Velapi and Tlotlo Sebeela" in a handwriting-style line.
 
 ---
 
@@ -231,14 +231,15 @@ We're starting in Rustenburg, Mogwase and Hartbeespoort. If you're somewhere els
 
 ## 10. Footer
 
-Project X · Websites, apps and automation for South African businesses
-[Town], [Province] · WhatsApp [number] · [email]
+V&S Studios · Websites, apps and automation for South African businesses
+Pretoria and Johannesburg, Gauteng · WhatsApp 068 497 6877 or 081 306 6270 · hello@vsstudios.co.za
 100% Black-owned · Level 1 B-BBEE (EME, sworn affidavit)
-Privacy notice · © 2026 Project X
+Privacy notice · © 2026 V&S Studios
 
 ---
 
 ## Meta
 
-**Title:** Guest house websites in Rustenburg & Hartbeespoort | Project X
-**Description:** Websites for small guest houses, B&Bs and lodges in South Africa. Take bookings directly on WhatsApp, get found on Google, and see a free mock-up of your homepage first.
+**Title:** Guest House Websites in Rustenburg & Hartbeespoort | V&S Studios
+**Description:** Websites for small guest houses, B&Bs and lodges in Rustenburg, Hartbeespoort and the North West. Take bookings directly on WhatsApp, show up on Google, and see a free mock-up of your homepage first.
+**Link preview image:** `landing/og-image.png` (1200×630): headline, wordmark and the blue mock-up button.
