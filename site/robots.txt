@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://twofolddigital.co.za/sitemap.xml
+Sitemap: https://project-x-iota-three.vercel.app/sitemap.xml

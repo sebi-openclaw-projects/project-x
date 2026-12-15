@@ -2,9 +2,9 @@
 
 ## Brand
 
-**TwoFold Digital.** Cream (`#f8f2e7`) and black (`#151311`), with cobalt blue (`#2f5bd3`) kept for the important buttons (the mock-up buttons, the sticky mobile bar, the form button and the recommended package) and a few pen marks (a lighter `#7b9bf2` on the black bands). Cobalt was picked over orange, gold and teal because it's the opposite of warm cream, so it stands out most, and it still shows on the black bands. Keeping it rare is what makes those buttons stand out. Don't add it to headings or icons. The colours are set in `site/tailwind.css`; run `npm run build` after changing them.
+**TwoFold Digital.** White pages with near-black text (`#0f172a`) and slate body text (`#475569`). Cobalt blue (`#2f5bd3`) is the one accent: buttons, links, icons, the recommended package and the highlighted part of the headline. The colours are set in `site/tailwind.css`; run `npm run build` after changing them.
 
-**Look:** carried over from the first site. Big Instrument Serif headings with Manrope for body text, black and cream bands, and hand-drawn pen marks (the underline in the hero, the circle around "15%", the arrow and note under How it works, the ticks, and the envelope sketch by the form). The wireframe sketch in the hero was removed on 2026-12-11. The fonts are in `site/fonts/` (about 68 KB, SIL Open Font License), so deploy that folder with the page.
+**Look (from 2026-12-15):** clean and professional. Manrope throughout, bold tight headings, white sections divided by thin lines, cards with light borders, simple line icons. The hand-drawn marks, serif headings and black/cream bands were removed. The font is in `site/fonts/` (SIL Open Font License).
 
 ## SEO
 
@@ -56,7 +56,7 @@
 npm run build
 ```
 
-The name, WhatsApp number, email, town, founders and mock-up turnaround are in the `SITE` block near the top of `<body>`.
+The name, WhatsApp number, email, town, founders and demo turnaround are in the `SITE` block near the top of `<body>`.
 
 ## What to prepare before launch
 
@@ -66,9 +66,9 @@ The name, WhatsApp number, email, town, founders and mock-up turnaround are in t
 - [ ] **WhatsApp Business number.** A dedicated number (a cheap prepaid SIM is fine) on the WhatsApp Business app, with a business profile: name, short description, hours, website link, and a greeting message ("Thanks for getting in touch! [Name 1] or [Name 2] will reply within one working day."). Put it in `SITE.whatsapp` in international format (`2782...`).
 - [ ] **Domain.** Register a .co.za for TwoFold Digital (once the real name is decided). Point it at Vercel.
 - [ ] **Business email** on that domain (for example hello@...). Verify the domain in Resend and set `QUOTE_FROM_EMAIL`.
-- [ ] **Form set-up.** `RESEND_API_KEY`, `QUOTE_TO_EMAIL` and `QUOTE_FROM_EMAIL` in Vercel. Send a test mock-up request from your phone on mobile data, and check it arrives.
+- [ ] **Form set-up.** `RESEND_API_KEY`, `QUOTE_TO_EMAIL` and `QUOTE_FROM_EMAIL` in Vercel. Send a test demo request request from your phone on mobile data, and check it arrives.
 - [ ] **Privacy notice.** Fill in the placeholders in `site/privacy.html`. Name the Information Officer, and register them with the Information Regulator.
-- [ ] **Promises you can keep.** The page promises a WhatsApp reply within one working day, a mock-up within 3 working days (`SITE.mockupDays`) and a full site in 2 to 3 weeks. Change those numbers if they're not realistic for you two.
+- [ ] **Promises you can keep.** The page promises a WhatsApp reply within one working day, a demo within 3 working days (`SITE.mockupDays`) and a full site in 2 to 3 weeks. Change those numbers if they're not realistic for you two.
 
 ### Should have
 - [ ] **Two demo sites**: one guest house and one self-catering place, with a made-up name and free-to-use photos, clearly labelled as demos. Uncomment the demo block in the founders section and link them there. They're your portfolio until you have clients.

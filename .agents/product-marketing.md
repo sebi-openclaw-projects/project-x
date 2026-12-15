@@ -1,6 +1,6 @@
 # Product Marketing Context
 
-**Document version:** v4
+**Document version:** v5
 **Last updated:** 2026-12-15
 
 > Scope note: the guest-house page **replaces the current site** as the homepage (decision 2026-12-10). The MCP-integrations messaging comes off. The company brand stays broader (web, apps, automation, software), so the name, logo and footer must not tie it to websites or hospitality.
@@ -153,6 +153,7 @@ Single buyer, so one main persona plus an influencer.
 | | | | | |
 
 ## Changelog
+- v5 (2026-12-15) — Main offer renamed from "free homepage mock-up" to "free website demo" (button: "Get a free website demo"). Look changed to white and professional: no hand-drawn marks, no serif headings. Local research stats (237 places) removed from the page.
 - v4 (2026-12-15) — Business renamed from V&S Studios to TwoFold Digital (domain twofolddigital.co.za, initials TF).
 - v3 (2026-12-11) — Button colour changed from burnt orange to cobalt blue (#2f5bd3); look carried over from the first site (serif headings, pen marks), without the hero wireframe sketch.
 - v2 (2026-12-11) — Business named V&S Studios (replaces the "Project X" placeholder). Visual identity: cream and black, with burnt orange reserved for primary buttons.

@@ -1,63 +1,44 @@
-/* Source styles for site/index.html.
+/* Source styles for site/index.html and site/privacy.html.
    Run `npm run build` after changing classes in the HTML or this file;
-   it compiles Tailwind and inlines the result into index.html between the tw markers. */
+   it compiles Tailwind and inlines the result into both pages between the tw markers. */
 @import "tailwindcss" source(none);
 @source "./index.html";
+@source "./privacy.html";
 
-/* Fonts (SIL Open Font License), served from site/fonts/ */
+/* Font (SIL Open Font License), served from site/fonts/ */
 @font-face {
   font-family: "Manrope Variable";
-  src: url("fonts/manrope-latin-wght-normal.woff2") format("woff2-variations");
+  src: url("/fonts/manrope-latin-wght-normal.woff2") format("woff2-variations");
   font-weight: 200 800;
   font-display: swap;
 }
-@font-face {
-  font-family: "Instrument Serif";
-  src: url("fonts/instrument-serif-latin-400-normal.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Instrument Serif";
-  src: url("fonts/instrument-serif-latin-400-italic.woff2") format("woff2");
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
 
-/* TwoFold Digital: cream and black bands, cobalt blue for the important buttons and the pen marks. */
+/* TwoFold Digital: white pages, near-black text, cobalt blue for buttons and accents. */
 @theme {
   --font-sans: "Manrope Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --font-serif: "Instrument Serif", ui-serif, Georgia, "Times New Roman", serif;
 
-  /* Cream */
-  --color-sand: #f8f2e7;      /* page background, text on black */
-  --color-sand-2: #efe5d4;    /* alternate cream bands */
-  --color-paper: #fffbf4;     /* cards and inputs */
-  --color-line: #e2d6c2;
+  --color-ink: #0f172a;        /* headings and main text */
+  --color-muted: #475569;      /* body text, 7.6:1 on white */
+  --color-subtle: #64748b;     /* small print, 4.8:1 on white */
+  --color-line: #e2e8f0;       /* borders and dividers */
+  --color-surface: #f8fafc;    /* cards, inputs, quiet panels */
 
-  /* Black */
-  --color-ink: #151311;       /* text, black bands */
-  --color-night: #0d0c0b;     /* footer */
-  --color-muted: #5c544b;     /* body text on cream, 6.7:1 */
+  --color-cta: #2f5bd3;        /* cobalt: primary buttons, links, icons. White text on it: 5.8:1 */
+  --color-cta-dark: #2448ad;   /* hover */
+  --color-cta-soft: #eef2fd;   /* icon backgrounds, badges */
 
-  /* Cobalt blue: primary buttons, the recommended package, and a few pen marks */
-  --color-cta: #2f5bd3;       /* white text on this: 5.8:1; on cream as text: 5.3:1 */
-  --color-cta-dark: #2448ad;  /* hover */
-  --color-pen: #7b9bf2;       /* lighter cobalt for pen marks on black bands */
-
-  --color-wa: #1fa855;        /* WhatsApp icon only */
-  --color-warn: #a3301c;
+  --color-wa: #1fa855;         /* WhatsApp icon only */
+  --color-warn: #b42318;
 }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body { background: var(--color-sand); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
-:focus-visible { outline: 3px solid var(--color-pen); outline-offset: 2px; }
+body { background: #fff; color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+a, button, summary { touch-action: manipulation; }
+:focus-visible { outline: 3px solid var(--color-cta); outline-offset: 2px; border-radius: 6px; }
 details > summary { list-style: none; }
 details > summary::-webkit-details-marker { display: none; }
-details[open] .faq-plus { transform: rotate(45deg); }
+details[open] .faq-icon { transform: rotate(45deg); }
+[id] { scroll-margin-top: 5rem; }
 
-/* The heading style from the first site: big, light serif. */
-.display { font-family: var(--font-serif); font-weight: 400; line-height: 1.04; letter-spacing: -0.01em; text-wrap: balance; }
+.heading { font-weight: 700; line-height: 1.1; letter-spacing: -0.025em; text-wrap: balance; }

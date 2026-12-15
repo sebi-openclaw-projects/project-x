@@ -2,7 +2,7 @@
 
 Website for TwoFold Digital, a South African studio that builds websites, apps and automation for businesses, starting with websites for guest houses, B&Bs and lodges.
 
-A single static page (HTML + Tailwind CSS) with one serverless function for the mock-up form. Deployed on Vercel.
+A single static page (HTML + Tailwind CSS) with one serverless function for the free website demo form. Deployed on Vercel.
 
 ## Requirements
 
@@ -24,7 +24,7 @@ site/                The website. Everything visitors see lives here.
   apple-touch-icon.png
   robots.txt, sitemap.xml
 api/
-  mockup.ts          Vercel function: emails mock-up requests through Resend
+  mockup.ts          Vercel function: emails demo requests through Resend
 scripts/
   build.mjs          Compiles the CSS into site/index.html, then copies site/ into dist/
 marketing/           Copy, reviews and launch notes
@@ -45,17 +45,17 @@ Run `npm run build` after changing any classes in the HTML or anything in `site/
 ## Changing details
 
 - **Name, WhatsApp numbers, founders, town:** the `SITE` block in `site/index.html`, plus the JSON-LD in its `<head>` and `site/privacy.html`.
-- **Domain:** search for `twofolddigital.co.za` in `site/` (canonical, link preview tags, JSON-LD, `robots.txt`, `sitemap.xml`).
+- **Web address:** the site currently uses `https://project-x-iota-three.vercel.app`. When it changes (new Vercel name or your own domain), search for it in `site/` and replace it everywhere: canonical, link preview tags, JSON-LD, `robots.txt`, `sitemap.xml`.
 - **Colours and fonts:** the `@theme` block in `site/tailwind.css`.
 
-## Mock-up form
+## Demo form
 
 The form posts to `/api/mockup`. The function checks the fields (including South African WhatsApp numbers), drops spam caught by a hidden field, and emails the request through [Resend](https://resend.com). It also works without JavaScript: it redirects back to `/?sent=1` or `/?error=1`.
 
 | Variable | Value |
 | --- | --- |
 | `RESEND_API_KEY` | Your Resend API key |
-| `QUOTE_TO_EMAIL` | The inbox that receives mock-up requests |
+| `QUOTE_TO_EMAIL` | The inbox that receives demo requests |
 | `QUOTE_FROM_EMAIL` | The sender, e.g. `TwoFold Digital <onboarding@resend.dev>` |
 
 Add them in Vercel under Project > Settings > Environment Variables. Until a domain is verified in Resend, keep the `onboarding@resend.dev` sender: it can only deliver to the email on your Resend account.
@@ -77,7 +77,7 @@ The old React version of the site was removed. It's kept in git under the tag `r
 
 - [ ] Domain bought, connected in Vercel, and used everywhere in `site/`
 - [ ] Resend variables set in Vercel
-- [ ] Test mock-up request sent from the live site and received
+- [ ] Test demo request sent from the live site and received
 - [ ] Both WhatsApp buttons tested on a phone
 - [ ] Information Officer registered with the Information Regulator
 - [ ] Sitemap submitted in Google Search Console
