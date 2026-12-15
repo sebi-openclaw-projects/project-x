@@ -1,74 +1,66 @@
-# Project X
+# TwoFold Digital
 
-Landing page for Project X, a South African studio that builds websites and MCP integrations for businesses. "Project X" is a placeholder name.
+Website for TwoFold Digital, a South African studio that builds websites, apps and automation for businesses, starting with websites for guest houses, B&Bs and lodges.
 
-Built with React, Vite, TypeScript and Tailwind CSS. Deployed on Vercel.
+A single static page (HTML + Tailwind CSS) with one serverless function for the mock-up form. Deployed on Vercel.
 
 ## Requirements
 
 - Node.js 22.12 or later
 - npm
-- The Vercel CLI, to run the quote form locally: `npm install -g vercel`
+- Python 3, for `npm run preview` (already on macOS)
+- Optional: the Vercel CLI (`npm install -g vercel`), to test the form locally
 
-## Getting started
+## Project structure
 
-```bash
-npm install
-npm run dev
 ```
-
-The site runs at http://localhost:5173. `npm run dev` does not run the `/api` functions, so the quote form returns an error there. To test the form locally, use `vercel dev` instead (see below).
+site/                The website. Everything visitors see lives here.
+  index.html         The landing page. The SITE settings block near the top
+                     holds the name, WhatsApp numbers, founders and town.
+  privacy.html       POPIA privacy notice
+  tailwind.css       Colours, fonts and other styles (source)
+  fonts/             Self-hosted fonts (SIL Open Font License)
+  og-image.png       Link preview image (1200×630)
+  apple-touch-icon.png
+  robots.txt, sitemap.xml
+api/
+  mockup.ts          Vercel function: emails mock-up requests through Resend
+scripts/
+  build.mjs          Compiles the CSS into site/index.html, then copies site/ into dist/
+marketing/           Copy, reviews and launch notes
+.agents/             Product marketing context used by the marketing skills
+vercel.json          Build settings, clean URLs and security headers
+```
 
 ## Scripts
 
 | Command | What it does |
 | --- | --- |
-| `npm run dev` | Starts the Vite dev server |
-| `npm run build` | Type-checks, then builds to `dist/` |
-| `npm run preview` | Serves the built `dist/` folder |
-| `npm run typecheck` | Type-checks without building |
+| `npm run build` | Compiles the Tailwind CSS into `site/index.html` and copies the site into `dist/` |
+| `npm run preview` | Builds, then serves `dist/` at http://127.0.0.1:4173 |
+| `npm run typecheck` | Type-checks the form function in `api/` |
 
-## Project structure
+Run `npm run build` after changing any classes in the HTML or anything in `site/tailwind.css`. The compiled CSS is inlined between the `tw-start` and `tw-end` markers in `site/index.html`; don't edit it by hand.
 
-```
-api/
-  quote.ts           Vercel function that emails quote requests
-public/
-  favicon.svg
-src/
-  config/site.ts     Company name, country and contact email
-  components/        One file per page section
-  App.tsx            Puts the sections in order
-  index.css          Tailwind import, colours and fonts
-index.html           Page title and meta tags
-```
+## Changing details
 
-## Changing the company name
+- **Name, WhatsApp numbers, founders, town:** the `SITE` block in `site/index.html`, plus the JSON-LD in its `<head>` and `site/privacy.html`.
+- **Domain:** search for `twofolddigital.co.za` in `site/` (canonical, link preview tags, JSON-LD, `robots.txt`, `sitemap.xml`).
+- **Colours and fonts:** the `@theme` block in `site/tailwind.css`.
 
-1. Edit `name` in `src/config/site.ts`.
-2. Edit the `<title>` and meta tags in `index.html`.
-3. Edit the default sender name in `api/quote.ts` and `.env.example`.
-4. Replace `public/favicon.svg`.
+## Mock-up form
 
-## Quote form
-
-The form posts to `/api/quote`. The function checks the fields, drops spam caught by a hidden field, and sends the request to your inbox through [Resend](https://resend.com). The email's reply-to is set to the sender, so you can reply directly.
-
-### Setup
-
-1. Create a Resend account and an API key.
-2. Copy `.env.example` to `.env.local` and fill in the values.
-3. Add the same three variables in Vercel under Project > Settings > Environment Variables.
+The form posts to `/api/mockup`. The function checks the fields (including South African WhatsApp numbers), drops spam caught by a hidden field, and emails the request through [Resend](https://resend.com). It also works without JavaScript: it redirects back to `/?sent=1` or `/?error=1`.
 
 | Variable | Value |
 | --- | --- |
 | `RESEND_API_KEY` | Your Resend API key |
-| `QUOTE_TO_EMAIL` | The address that receives quote requests |
-| `QUOTE_FROM_EMAIL` | The sender address |
+| `QUOTE_TO_EMAIL` | The inbox that receives mock-up requests |
+| `QUOTE_FROM_EMAIL` | The sender, e.g. `TwoFold Digital <onboarding@resend.dev>` |
 
-Until your domain is verified in Resend, keep `QUOTE_FROM_EMAIL` as `Project X <onboarding@resend.dev>`. That address can only deliver to the email on your Resend account. After you buy the domain, verify it in Resend and change the sender to an address on it, such as `quotes@yourdomain.co.za`.
+Add them in Vercel under Project > Settings > Environment Variables. Until a domain is verified in Resend, keep the `onboarding@resend.dev` sender: it can only deliver to the email on your Resend account.
 
-### Running the form locally
+To test the form locally, copy `.env.example` to `.env.local`, fill it in, then:
 
 ```bash
 vercel link    # once, to connect this folder to the Vercel project
@@ -77,20 +69,16 @@ vercel dev
 
 ## Deploying
 
-1. In Vercel, import the GitHub repo. Vercel detects Vite and uses `npm run build` with `dist` as the output folder.
-2. Add the environment variables listed above.
-3. Every push to `main` deploys to production. Other branches and pull requests get a preview URL.
+`vercel.json` tells Vercel to run `npm run build` and serve `dist/`. The function in `api/` deploys alongside it. Every push to the production branch (`main`) goes live; other branches and pull requests get a preview URL.
+
+The old React version of the site was removed. It's kept in git under the tag `react-site-archive`.
 
 ## Launch checklist
 
-Do not launch until every item is done.
-
-- [ ] Final company name in place (see "Changing the company name")
-- [ ] Custom domain connected in Vercel
-- [ ] Domain verified in Resend, and `QUOTE_FROM_EMAIL` uses it
-- [ ] Final favicon
-- [ ] Privacy policy page, written for POPIA, linked in the footer
-- [ ] Terms and conditions page, linked in the footer
-- [ ] No "Made with" badges or tags anywhere on the site
-- [ ] Test quote sent from the live site and received
+- [ ] Domain bought, connected in Vercel, and used everywhere in `site/`
+- [ ] Resend variables set in Vercel
+- [ ] Test mock-up request sent from the live site and received
+- [ ] Both WhatsApp buttons tested on a phone
+- [ ] Information Officer registered with the Information Regulator
+- [ ] Sitemap submitted in Google Search Console
 - [ ] Checked on a phone and a desktop browser
