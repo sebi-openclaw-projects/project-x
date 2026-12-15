@@ -1,7 +1,7 @@
 # Landing page copy: guest houses
 
 Status: final copy. The psychology and CRO changes in [reviews.md](reviews.md) are applied below.
-Business name appears as **V&S Studios** everywhere. In the HTML it's set once in a config block.
+Business name appears as **TwoFold Digital** everywhere. In the HTML it's set once in a config block.
 
 Things in `[square brackets]` are placeholders to fill before launch. `[NEED: ...]` marks proof we don't have yet.
 
@@ -106,13 +106,13 @@ Feature blocks (eyebrow = feature, heading = benefit):
 
 **H2:** Hi, we're Junior Velapi and Tlotlo Sebeela
 
-**Body:** We're two developers from Pretoria and Johannesburg, Gauteng. We started V&S Studios to build websites, apps and software for South African businesses, and we're starting with guest houses because that's where we saw the clearest need. When we looked at places around us, most were hard to find online.
+**Body:** We're two developers from Pretoria and Johannesburg, Gauteng. We started TwoFold Digital to build websites, apps and software for South African businesses, and we're starting with guest houses because that's where we saw the clearest need. When we looked at places around us, most were hard to find online.
 
 If you've been let down by a "web guy" who disappeared, we understand. So we work differently. You talk to the two of us directly on WhatsApp. We're close enough to come and see your place. And everything we build for you is in your name.
 
 We're new, so we don't have a wall of reviews yet. That's why you see your homepage before you pay anything.
 
-**Small line:** V&S Studios is 100% Black-owned, with Level 1 B-BBEE status as an exempt micro enterprise.
+**Small line:** TwoFold Digital is 100% Black-owned, with Level 1 B-BBEE status as an exempt micro enterprise.
 
 **Placeholder block (hidden until we have it):** Our work. [Client site 1], [Client site 2]. "[Testimonial]" — [Owner, Place, Town].
 [NEED: first client sites and testimonials. Until then, show demo sites, clearly labelled as demos.]
@@ -231,15 +231,15 @@ We're starting in Rustenburg, Mogwase and Hartbeespoort. If you're somewhere els
 
 ## 10. Footer
 
-V&S Studios · Websites, apps and automation for South African businesses
-Pretoria and Johannesburg, Gauteng · WhatsApp 068 497 6877 or 081 306 6270 · hello@vsstudios.co.za
+TwoFold Digital · Websites, apps and automation for South African businesses
+Pretoria and Johannesburg, Gauteng · WhatsApp 068 497 6877 or 081 306 6270 · hello@twofolddigital.co.za
 100% Black-owned · Level 1 B-BBEE (EME, sworn affidavit)
-Privacy notice · © 2026 V&S Studios
+Privacy notice · © 2026 TwoFold Digital
 
 ---
 
 ## Meta
 
-**Title:** Guest House Websites in Rustenburg & Hartbeespoort | V&S Studios
+**Title:** Guest House Websites in Rustenburg & Hartbeespoort | TwoFold Digital
 **Description:** Websites for small guest houses, B&Bs and lodges in Rustenburg, Hartbeespoort and the North West. Take bookings directly on WhatsApp, show up on Google, and see a free mock-up of your homepage first.
 **Link preview image:** `landing/og-image.png` (1200×630): headline, wordmark and the blue mock-up button.

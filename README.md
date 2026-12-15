@@ -1,6 +1,6 @@
-# V&S Studios
+# TwoFold Digital
 
-Website for V&S Studios, a South African studio that builds websites, apps and automation for businesses, starting with websites for guest houses, B&Bs and lodges.
+Website for TwoFold Digital, a South African studio that builds websites, apps and automation for businesses, starting with websites for guest houses, B&Bs and lodges.
 
 Built with React, Vite, TypeScript and Tailwind CSS. Deployed on Vercel.
 
@@ -66,7 +66,7 @@ The form posts to `/api/quote`. The function checks the fields, drops spam caugh
 | `QUOTE_TO_EMAIL` | The address that receives quote requests |
 | `QUOTE_FROM_EMAIL` | The sender address |
 
-Until your domain is verified in Resend, keep `QUOTE_FROM_EMAIL` as `V&S Studios <onboarding@resend.dev>`. That address can only deliver to the email on your Resend account. After you buy the domain, verify it in Resend and change the sender to an address on it, such as `quotes@yourdomain.co.za`.
+Until your domain is verified in Resend, keep `QUOTE_FROM_EMAIL` as `TwoFold Digital <onboarding@resend.dev>`. That address can only deliver to the email on your Resend account. After you buy the domain, verify it in Resend and change the sender to an address on it, such as `quotes@yourdomain.co.za`.
 
 ### Running the form locally
 

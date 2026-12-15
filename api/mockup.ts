@@ -67,7 +67,7 @@ export async function POST(request: Request) {
 
   const apiKey = process.env.RESEND_API_KEY
   const to = process.env.QUOTE_TO_EMAIL
-  const from = process.env.QUOTE_FROM_EMAIL ?? 'V&S Studios <onboarding@resend.dev>'
+  const from = process.env.QUOTE_FROM_EMAIL ?? 'TwoFold Digital <onboarding@resend.dev>'
 
   if (!apiKey || !to) {
     console.error('mockup: RESEND_API_KEY or QUOTE_TO_EMAIL is not set')

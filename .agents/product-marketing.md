@@ -1,12 +1,12 @@
 # Product Marketing Context
 
-**Document version:** v3
-**Last updated:** 2026-12-11
+**Document version:** v4
+**Last updated:** 2026-12-15
 
 > Scope note: the guest-house page **replaces the current site** as the homepage (decision 2026-12-10). The MCP-integrations messaging comes off. The company brand stays broader (web, apps, automation, software), so the name, logo and footer must not tie it to websites or hospitality.
 
 ## Product Overview
-**Name:** V&S Studios
+**Name:** TwoFold Digital
 **One-liner:** Websites that help small South African guest houses take bookings directly, built and looked after by two local developers you can WhatsApp.
 **What it does:** We build a fast, mobile-first website for an owner-run guest house, B&B, lodge or self-catering place, with rooms, photos, rates and a WhatsApp or enquiry-form booking route. We set up their own domain and professional email, clean up their Google Business Profile so they show properly on Google Maps, and then look after the site every month for a small fee.
 **Product category:** Website design for guest houses / B&B websites (how owners search: "website for my guest house", "B&B website", "web designer Rustenburg").
@@ -153,6 +153,7 @@ Single buyer, so one main persona plus an influencer.
 | | | | | |
 
 ## Changelog
+- v4 (2026-12-15) — Business renamed from V&S Studios to TwoFold Digital (domain twofolddigital.co.za, initials TF).
 - v3 (2026-12-11) — Button colour changed from burnt orange to cobalt blue (#2f5bd3); look carried over from the first site (serif headings, pen marks), without the hero wireframe sketch.
 - v2 (2026-12-11) — Business named V&S Studios (replaces the "Project X" placeholder). Visual identity: cream and black, with burnt orange reserved for primary buttons.
 - v1 (2026-12-10) — Initial context from the founders' launch brief and the existing repo; packages split by place size and job, guarantee, WhatsApp/form booking, and replacing the current homepage confirmed by the founders.
