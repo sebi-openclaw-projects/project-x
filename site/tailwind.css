@@ -1,10 +1,10 @@
-/* Source styles for landing/index.html.
-   Run `npm run build:landing` after changing classes in the HTML or this file;
+/* Source styles for site/index.html.
+   Run `npm run build` after changing classes in the HTML or this file;
    it compiles Tailwind and inlines the result into index.html between the tw markers. */
 @import "tailwindcss" source(none);
 @source "./index.html";
 
-/* Fonts (SIL Open Font License), served from landing/fonts/ */
+/* Fonts (SIL Open Font License), served from site/fonts/ */
 @font-face {
   font-family: "Manrope Variable";
   src: url("fonts/manrope-latin-wght-normal.woff2") format("woff2-variations");

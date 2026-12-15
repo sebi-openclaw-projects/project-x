@@ -242,4 +242,4 @@ Privacy notice · © 2026 TwoFold Digital
 
 **Title:** Guest House Websites in Rustenburg & Hartbeespoort | TwoFold Digital
 **Description:** Websites for small guest houses, B&Bs and lodges in Rustenburg, Hartbeespoort and the North West. Take bookings directly on WhatsApp, show up on Google, and see a free mock-up of your homepage first.
-**Link preview image:** `landing/og-image.png` (1200×630): headline, wordmark and the blue mock-up button.
+**Link preview image:** `site/og-image.png` (1200×630): headline, wordmark and the blue mock-up button.
